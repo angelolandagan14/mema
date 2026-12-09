@@ -1,0 +1,90 @@
+:root{--bg:#0c1222;--panel:#151d33;--line:#27324f;--text:#eef3ff;--muted:#9fb0d0;--c:#6ec6f5}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.6 "Inter",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bebas Neue","Inter",sans-serif;font-weight:400;letter-spacing:.03em;line-height:.95;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:1.25rem}
+
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.25rem 0;font-size:.95rem;font-weight:600}
+.top a{text-decoration:none;border-bottom:2px solid var(--c)}
+.top span{color:var(--muted)}
+
+/* hero */
+.hero{border-top:0;padding:3rem 0 3.5rem}
+.kicker{color:var(--c);font-weight:600;margin:0 0 .5rem}
+.hero h1{font-size:clamp(3.5rem,14vw,9rem)}
+.hero p:last-child{max-width:36rem;color:var(--muted);font-size:1.15rem;margin-top:1.25rem}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.filters button{background:none;border:1px solid var(--line);color:var(--text);padding:.4rem 1rem;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+
+/* player cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:1rem}
+.card{display:flex;flex-direction:column;padding:0;text-align:left;background:var(--panel);color:var(--text);border:2px solid var(--line);border-radius:.6rem;overflow:hidden;cursor:pointer;font:inherit;transition:border-color .2s,transform .2s}
+.card[hidden]{display:none}
+.card:hover{transform:translateY(-3px);border-color:var(--c)}
+.card[aria-pressed="true"]{border-color:var(--c);background:linear-gradient(160deg,var(--panel),color-mix(in srgb,var(--c) 28%,var(--panel)))}
+.card .info{display:block;padding:.8rem 1rem 1rem;border-top:3px solid var(--c)}
+.card .info b{display:block;font:400 1.5rem "Bebas Neue",sans-serif;letter-spacing:.03em;line-height:1.05;color:var(--text)}
+.card .info span{display:block;color:var(--muted);font-size:.85rem;margin-top:.2rem}
+
+/* picture box (ginagamit sa card at sa detail) */
+.pic{position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(160deg,var(--c),#101830)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.pic .ph-no{font:400 5rem "Bebas Neue",sans-serif;font-style:normal;line-height:1;opacity:.35}
+.pic .ph-t{position:absolute;left:0;right:0;top:.6rem;padding:0 .5rem;font-style:normal;font-size:.7rem;line-height:1.3;opacity:.9;word-break:break-all}
+
+/* detail */
+.detail{display:grid;grid-template-columns:15rem 1fr 1fr;gap:2rem;align-items:start;--c:#6ec6f5}
+.d-pic .pic{border-radius:.6rem;border:2px solid var(--c)}
+.d-pic .ph-no{font-size:8rem}
+.d-left h2{font-size:clamp(2.4rem,6vw,3.6rem);margin:0 0 .25rem;color:var(--text)}
+.d-left .school{color:var(--c);margin:0 0 1rem;font-weight:600}
+.d-left p{max-width:30rem}
+.facts{list-style:none;margin:1.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+.facts li{background:var(--panel);border-left:4px solid var(--c);padding:.6rem .8rem;border-radius:.3rem}
+.facts small{display:block;color:var(--muted);font-size:.78rem}
+.facts b{font-weight:600}
+.d-right h3{font-size:1.8rem;margin-bottom:.75rem}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.75rem;padding:0;list-style:none}
+.skills li{border:1px solid var(--c);color:var(--c);border-radius:.3rem;padding:.25rem .8rem;font-weight:600;font-size:.9rem}
+.bar{display:flex;align-items:center;gap:.8rem;margin-top:.7rem;font-size:.9rem}
+.bar span{width:5rem;color:var(--muted)}
+.bar i{flex:1;height:.6rem;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:var(--v,0);background:var(--c);border-radius:99px;transition:width .7s ease}
+.note{color:var(--muted);font-size:.82rem;margin-top:1rem}
+
+/* about */
+.about{max-width:40rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tags span{border:1px solid var(--muted);border-radius:.3rem;padding:.2rem .8rem;font-weight:600;font-size:.9rem}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:900px){
+  .detail{grid-template-columns:12rem 1fr;gap:1.5rem}
+  .d-right{grid-column:1 / -1}
+}
+@media (max-width:560px){
+  .detail{grid-template-columns:1fr}
+  .d-pic{max-width:14rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.chip.back{display:inline-block;margin-bottom:1rem;color:var(--c);font-weight:600;text-decoration:none}
+.skills .chip:focus-visible{outline-offset:2px}
+
+.skills .chip{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.skills .chip:hover{color:var(--text)}
+.skills .chip:focus-visible{outline-offset:2px}
+.chip.back{display:inline-block;margin-bottom:1rem;padding:0;background:none;border:0;font:inherit;color:var(--c);font-weight:600;cursor:pointer}
+
+.skills .chip{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.skills .chip:hover{color:var(--text)}
+.skills .chip:focus-visible{outline-offset:2px}
+.chip.back{display:inline-block;margin-bottom:1rem;padding:0;background:none;border:0;font:inherit;color:var(--c);font-weight:600;cursor:pointer}

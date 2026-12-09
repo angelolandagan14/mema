@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angelo Landagan – CS Student Seeking OJT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#home"> </a>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="#contact">Let’s talk</a>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="label">Hello, my name is</p>
+      <h1>Angelo<br>Landagan</h1>
+      <p class="role">CS student seeking OJT in web development</p>
+      <div class="social">
+        <a href="https://github.com/dashboard" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+        <a href="https://mail.google.com/mail/u/0/" target="_blank" rel="noopener" aria-label="Gmail">GM</a>
+        <a href="https://www.facebook.com/angelo.landagan.752" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="photo.png" alt="Photo of Angelo Landagan" onerror="this.remove()">
+    </div>
+  </section>
+
+  <section id="services" class="block">
+    <div class="head"><div><p class="num">01.</p><h2>Services</h2></div><a class="btn ghost" href="#projects">View my projects</a></div>
+    <div class="cards">
+      <article class="card on"><span class="ico">◆</span><h3>Web Development</h3><p>I build responsive websites with HTML, CSS and JavaScript that work on any phone.</p></article>
+      <article class="card"><span class="ico">◆</span><h3>UI Design</h3><p>I turn ideas into clean, simple layouts with readable text and clear buttons.</p></article>
+      <article class="card"><span class="ico">◆</span><h3>Testing &amp; Documentation</h3><p>I check pages for bugs and write clear notes so teammates can follow my work.</p></article>
+    </div>
+    <div class="stats">
+      <div><b data-n="486">0</b><span>OJT hours needed</span></div>
+      <div><b data-n="4">0</b><span>Projects</span></div>
+      <div><b data-n="9">0</b><span>Tools</span></div>
+      <div><b data-n="4">0</b><span>Year level</span></div>
+    </div>
+  </section>
+
+  <section id="about" class="block">
+    <p class="num">02.</p><h2>About</h2>
+    <div class="about">
+      <p>I’m a fourth-year BS Computer Science student who enjoys turning class requirements into working websites. I care about readable code, simple interfaces and pages that load quickly.</p>
+      <ul class="facts">
+        <li><span>Course</span>BS Computer Science </li>
+        <li><span>School</span>Cavite State University, Bacoor Campus </li>
+        <li><span>Required hours</span>486 hours, start January</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="block">
+    <p class="num">03.</p><h2>Projects</h2>
+    <div class="cards">
+      <a class="proj" href="kuroko.html" target="_blank" rel="noopener">
+        <div class="thumb" style="--c:#2b8fd6">
+          <img src="mainpic.jpg" alt="Kuroko no Basket fan page">
+        </div>
+        <h3>Kuroko No Basket ↗</h3>
+        <p>Kuroko's Basketball (Kuroko no Basuke) is a fast-paced sports
+          anime and manga about Tetsuya Kuroko, the unassuming "phantom sixth man"
+          of Teiko Middle School's dominant Generation of Miracles, who teams
+          up with powerhouse transfer Taiga Kagami at Seirin High School to
+          defeat his former teammates and win Japan's national championships.</p>
+      </a>
+
+      <a class="proj" href="coffee.html" target="_blank" rel="noopener">
+        <div class="thumb" style="--c:#2b50ff">
+          <img src="coffee.jpg" alt="Gelo's Coffee online menu">
+        </div>
+        <h3>Gelo's Coffee ↗</h3>
+        <p>Ordering website for a local café.</p>
+      </a>
+
+      <a class="proj" href="games.html" target="_blank" rel="noopener">
+        <div class="thumb" style="--c:#5b7cff"> 
+          <img src="games.jpg" alt="Favorite games list">
+        </div>
+        <h3>Favorite Games ↗</h3>
+        <p>Filterable list of the games I love, with ratings and hours played.</p>
+      </a>
+
+      <a class="proj" href="anime.html" target="_blank" rel="noopener">
+        <div class="thumb" style="--c:#2b8fd6">
+          <img src="anime.jpg" alt="Favorite anime list">
+        </div>
+        <h3>Favorite Anime ↗</h3>
+        <p>Searchable anime list where you can save the ones to watch next.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="block contact">
+    <p class="num">04.</p><h2>Open for OJT</h2>
+    <p class="lead">Hiring managers and HR teams: I can send my resume, endorsement letter and schedule on request.</p>
+
+    <ul class="contact-list">
+      <li>
+        <small>Email</small>
+        <a href="mailto:angelo.landagan14@gmail.com">angelo.landagan14@gmail.com</a>
+      </li>
+      <li>
+        <small>Contact number</small>
+        <a href="tel:+639123456789">0912 345 6789</a>
+      </li>
+      <li>
+        <small>Facebook</small>
+        <a href="https://www.facebook.com/your.username" target="_blank" rel="noopener">facebook.com/your.username</a>
+      </li>
+    </ul>
+
+    <div class="row">
+      <a class="btn" href="mailto:angelo.landagan14@gmail.com">Send an email</a>
+      <button class="btn ghost" id="copy" type="button">Copy email address</button>
+    </div>
+    <p id="toast" role="status"></p>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Angelo Landagan</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

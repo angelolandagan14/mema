@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gelo's Coffee Shop – Online Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="coffee.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="index.html">← Back to portfolio</a>
+    <span>Practice project by Angelo Landagan</span>
+  </header>
+
+  <section class="hero">
+    <p class="kicker">Local café</p>
+    <h1>Gelo's Coffee Shop</h1>
+    <p>Fresh coffee, cool drinks and warm pastries.<p> Pick an item to see its size, taste and price, then add it to your order.</p>
+  </section>
+
+  <section aria-labelledby="pick">
+    <h2 id="pick">Our menu</h2>
+    <div class="filters" role="group" aria-label="Filter menu">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="coffee" aria-pressed="false">Coffee</button>
+      <button type="button" data-f="non" aria-pressed="false">Non-coffee</button>
+      <button type="button" data-f="pastry" aria-pressed="false">Pastries</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="detail" class="detail" aria-live="polite"></section>
+
+  <section id="order" aria-labelledby="ordh">
+    <h2 id="ordh">Your order</h2>
+    <div id="cart"></div>
+  </section>
+
+  <section>
+    <h2>Visit us</h2>
+    <ul class="info-list">
+      <li><small>Address</small>📍Soldiers Hills 10 Molino 6 Phase 1 Lot 3 Block 10, Imus Cavite </li>
+      <li><small>Open</small>🗓️ Daily, 8:00 AM – 9:00 PM</li>
+      <li><small>Contact</small>📞 0912 345 6789</li>
+    </ul>
+    <p class="about">I made this page to practice HTML layout, CSS variables and JavaScript that updates content when you click. The characters and the series belong to their original creators and studio. This is a fan tribute and is not affiliated with them. I used jersey numbers and team colours instead of official artwork.</p>
+    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+  </section>
+
+  <footer>© <span id="yr"></span> Angelo Landagan · <a href="index.html">Back to portfolio</a></footer>
+</div>
+<script src="coffee.js"></script>
+</body>
+</html>

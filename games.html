@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Favorite Games – Angelo Landagan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="games.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="index.html">← Back to portfolio</a>
+    <span>Practice project by Angelo Landagan</span>
+  </header>
+
+  <section class="hero">
+    <h1>My Favorite Games</h1>
+    <p>Games I keep coming back to. Filter by genre, sort by my rating, and tap a card to read why I like it.</p>
+  </section>
+
+  <section aria-labelledby="list">
+    <h2 id="list">Game list <span id="count"></span></h2>
+    <div class="tools">
+      <div class="filters" role="group" aria-label="Filter by genre" id="filters"></div>
+      <label class="sort">Sort by
+        <select id="sort">
+          <option value="rating">Highest rating</option>
+          <option value="title">Title A–Z</option>
+          <option value="hours">Most hours played</option>
+        </select>
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <footer>© <span id="yr"></span> Angelo Landagan · <a href="index.html">Back to portfolio</a></footer>
+</div>
+<script src="games.js"></script>
+</body>
+</html>
